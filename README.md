@@ -51,6 +51,7 @@ For another tool, put the finding files in `runs/LIBRARY.MODEL.PASS/`, with the 
 |---|---|
 | `data/*.json` | The 109 fixes with links, and which ones count |
 | `results/runs.csv` | The 45 runs: what each one reported and found, with the price and time |
+| `results/hint_test.csv` | The test that named the buggy file |
 | `results/blind_check.csv` | The second opinion on 28 fixes |
 | `findings/` | The 384 model tests that match a public fix |
 
@@ -65,6 +66,17 @@ Sonnet, Opus and Haiku each did one more search on x402, and then we told them t
 | Sonnet 5.5 | 2 | 3 |
 | Opus 5.5 | 0 | 2 |
 | Haiku 5.5 | 0 | 1 |
+
+## Naming the file
+
+An early test gave Opus and Haiku the name of the buggy file. This table compares it with the main runs on the same 10 bugs ([hint_test.csv](results/hint_test.csv)).
+
+| Bugs found, of 10 | Whole library, mean of 3 passes | File named, 1 try |
+|---|---|---|
+| Opus 5.5 | 4.3 | 8 |
+| Haiku 5.5 | 4.0 | 7 |
+
+The two setups are not the same. The early test did not block the network, did not set the effort to high, and had one try for each bug. It also had an 11th bug from another library, which neither model found. One of the 10 is [ach#2003](https://github.com/moov-io/ach/pull/2003), which is not in the list of 88 (see Limits).
 
 ## Limits
 
