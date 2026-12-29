@@ -1,0 +1,94 @@
+[
+ {
+  "commit": "a756a04",
+  "title": "Reject a check image routing number with the wrong check digit.",
+  "link": "https://github.com/moov-io/imagecashletter/pull/508",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "e5466cc",
+  "title": "reader: keep parsed RoutingNumberSummary records",
+  "link": "https://github.com/moov-io/imagecashletter/pull/521",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "7a48385",
+  "title": "cashLetter: keep caller-set BOFDItemSequenceNumber on returns",
+  "link": "https://github.com/moov-io/imagecashletter/pull/529",
+  "kept": true,
+  "proof": "test fails before the fix, 100% of the touched code is older than the snapshot"
+ },
+ {
+  "commit": "ef8d5db",
+  "title": "files: return a JSON object from validate and delete endpoints",
+  "link": "https://github.com/moov-io/imagecashletter/pull/539",
+  "kept": false,
+  "removed_because": "response shape",
+  "proof": "test fails before the fix, 100% of the touched code is older than the snapshot"
+ },
+ {
+  "commit": "c07347c",
+  "title": "fix: validate the image view data and analysis records of return items",
+  "link": "https://github.com/moov-io/imagecashletter/pull/544",
+  "kept": true,
+  "proof": "test fails before the fix, 100% of the touched code is older than the snapshot"
+ },
+ {
+  "commit": "8df3753",
+  "title": "fix: read all six digits of the Routing Number Summary item count",
+  "link": "https://github.com/moov-io/imagecashletter/pull/550",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "435b1e4",
+  "title": "fix: count Credit and Routing Number Summary records in TotalRecordCount",
+  "link": "https://github.com/moov-io/imagecashletter/pull/552",
+  "kept": true,
+  "proof": "test fails before the fix, 100% of the touched code is older than the snapshot"
+ },
+ {
+  "commit": "5a27dd5",
+  "title": "fix: increment the sequence numbers of returns without one",
+  "link": "https://github.com/moov-io/imagecashletter/pull/553",
+  "kept": true,
+  "proof": "test fails before the fix, 100% of the touched code is older than the snapshot"
+ },
+ {
+  "commit": "3827645",
+  "title": "fix: keep a caller-set EndorsingBankItemSequenceNumber on return addendum D",
+  "link": "https://github.com/moov-io/imagecashletter/pull/554",
+  "kept": true,
+  "proof": "test fails before the fix, 100% of the touched code is older than the snapshot"
+ },
+ {
+  "commit": "286309f",
+  "title": "fix: keep a caller-set BOFDItemSequenceNumber on check addendum A",
+  "link": "https://github.com/moov-io/imagecashletter/pull/556",
+  "kept": true,
+  "proof": "test fails before the fix, 100% of the touched code is older than the snapshot"
+ },
+ {
+  "commit": "d4de525",
+  "title": "fix: count Credit Items in FileControl.TotalItemCount",
+  "link": "https://github.com/moov-io/imagecashletter/pull/564",
+  "kept": true,
+  "proof": "test fails before the fix, 100% of the touched code is older than the snapshot"
+ },
+ {
+  "commit": "c9bca88",
+  "title": "fix: write blanks for dates that aren't set",
+  "link": "https://github.com/moov-io/imagecashletter/pull/567",
+  "kept": true,
+  "proof": "test fails before the fix, 100% of the touched code is older than the snapshot"
+ },
+ {
+  "commit": "6c7e951",
+  "title": "fix: keep caller-set values when building control records",
+  "link": "https://github.com/moov-io/imagecashletter/pull/568",
+  "kept": true,
+  "proof": "test fails before the fix, 100% of the touched code is older than the snapshot"
+ }
+]

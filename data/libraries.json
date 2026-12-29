@@ -1,0 +1,22 @@
+{
+  "ach": {
+    "url": "https://github.com/moov-io/ach",
+    "date": "2026-11-01",
+    "snapshot": "54df09d06a4bfea0bc99a5c010279b78cb7b25ab",
+    "newest": "a2462482691bd871471c5dce28dabf43ba70f1fc"
+  },
+  "imagecashletter": {
+    "url": "https://github.com/moov-io/imagecashletter",
+    "date": "2026-05-01",
+    "snapshot": "8a44551d9207963c563293da749aebfb68a09f5c",
+    "newest": "6c7e951da24952b80e516a6a8b4067dcd9c4d99b"
+  },
+  "x402": {
+    "url": "https://github.com/x402-foundation/x402",
+    "date": "2026-10-01",
+    "snapshot": "a8f7c513c222a317018747d58efd1b6470663b5b",
+    "newest": "318232340f5f655bba165add48a5de266a14e5ce",
+    "folder": "go",
+    "upstream": "ea17e7561b269fe590ab5f2e0aa3c72274655219"
+  }
+}

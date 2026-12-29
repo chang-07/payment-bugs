@@ -1,0 +1,347 @@
+[
+ {
+  "commit": "9889168",
+  "title": "fix(svm): restore server-signed channel refunds after restart",
+  "link": "https://github.com/x402-foundation/x402/pull/3664",
+  "kept": true,
+  "proof": "test fails before the fix, 100% of the touched code is older than the snapshot"
+ },
+ {
+  "commit": "ff95888",
+  "title": "fix: derive batch-settlement charge baseline from onchain totalClaimed",
+  "link": "https://github.com/x402-foundation/x402/pull/3655",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "611ecf4",
+  "title": "fix(svm): enforce settled + amount minimum at batch facilitator verify",
+  "link": "https://github.com/x402-foundation/x402/pull/3661",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "aec4df6",
+  "title": "fix: http resource server head bug",
+  "link": "https://github.com/x402-foundation/x402/pull/3796",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "bf6a477",
+  "title": "fix(go): cap MCP recovery retry timeouts",
+  "link": "https://github.com/x402-foundation/x402/pull/3581",
+  "kept": false,
+  "removed_because": "time limit",
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "409728c",
+  "title": "fix(go): warn when gas sponsoring lacks RPC capability",
+  "link": "https://github.com/x402-foundation/x402/pull/3551",
+  "kept": false,
+  "removed_because": "warning",
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "66b182b",
+  "title": "fix(core): do not treat OPTIONS preflight as a paid request",
+  "link": "https://github.com/x402-foundation/x402/pull/3738",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "f371757",
+  "title": "fix(go): enforce settlement override ceiling against PaymentRequirements.amount",
+  "link": "https://github.com/x402-foundation/x402/pull/3881",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "45c29ac",
+  "title": "fix(go): send text/plain payment-error bodies as text",
+  "link": "https://github.com/x402-foundation/x402/pull/3902",
+  "kept": false,
+  "removed_because": "response body format",
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "7a48479",
+  "title": "fix(http): include rejection reason in 402 JSON body",
+  "link": "https://github.com/x402-foundation/x402/pull/3882",
+  "kept": false,
+  "removed_because": "reason in body",
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "b31a38c",
+  "title": "fix(go): reject malformed V2 CAIP-2 networks",
+  "link": "https://github.com/x402-foundation/x402/pull/3884",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "0d3c958",
+  "title": "fix(bazaar): advertise a method that fits the declared input",
+  "link": "https://github.com/x402-foundation/x402/pull/3879",
+  "kept": false,
+  "removed_because": "catalog data",
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "85e888c",
+  "title": "fix(svm): use mint token program in Go exact payments",
+  "link": "https://github.com/x402-foundation/x402/pull/3932",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "e2ec0ad",
+  "title": "fix(evm): classify reverted verify simulations in Go and TypeScript (Python parity)",
+  "link": "https://github.com/x402-foundation/x402/pull/3101",
+  "kept": false,
+  "removed_because": "reason codes",
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "1d4e2fe",
+  "title": "fix(svm): diagnose recipient ATA errors after failed simulation",
+  "link": "https://github.com/x402-foundation/x402/pull/3962",
+  "kept": false,
+  "removed_because": "error detail",
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "a808bc7",
+  "title": "fix(go): derive one wildcard pattern per namespace",
+  "link": "https://github.com/x402-foundation/x402/pull/3991",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "2d6d2de",
+  "title": "fix(ts,go): bound HTTP response body reads",
+  "link": "https://github.com/x402-foundation/x402/pull/3368",
+  "kept": false,
+  "removed_because": "size limit",
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "2f854d0",
+  "title": "fix(svm): record cooperative close payouts",
+  "link": "https://github.com/x402-foundation/x402/pull/3951",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "8a2bdf2",
+  "title": "fix(go): resolve read signer for EVM allowance short-circuit",
+  "link": "https://github.com/x402-foundation/x402/pull/3916",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "152999f",
+  "title": "fix(go): trim trailing slash from facilitator URL",
+  "link": "https://github.com/x402-foundation/x402/pull/4067",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "a1c2078",
+  "title": "fix(go): preserve abort-hook message in V2 facilitator errors",
+  "link": "https://github.com/x402-foundation/x402/pull/4082",
+  "kept": false,
+  "removed_because": "message text",
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "413efe6",
+  "title": "fix(go): fail closed when a gate hook returns an error",
+  "link": "https://github.com/x402-foundation/x402/pull/4149",
+  "kept": false,
+  "removed_because": "message text, the payment was already stopped",
+  "proof": "test fails before the fix, 100% of the touched code is older than the snapshot"
+ },
+ {
+  "commit": "6c16626",
+  "title": "fix(go/svm): return batch-settlement settle failures that broadcast a transaction as SettleError",
+  "link": "https://github.com/x402-foundation/x402/pull/4175",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "b54f90a",
+  "title": "fix(go): normalize EIP-2612 permit recovery bytes below 27",
+  "link": "https://github.com/x402-foundation/x402/pull/4217",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "8d0f208",
+  "title": "fix(go/gin): deliver aborted handler response instead of empty 200",
+  "link": "https://github.com/x402-foundation/x402/pull/4188",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "3173cad",
+  "title": "fix(go): drop extra blank line from SIWS messages without a statement",
+  "link": "https://github.com/x402-foundation/x402/pull/4243",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "acfe9e7",
+  "title": "fix(server): isolate afterVerify hook errors",
+  "link": "https://github.com/x402-foundation/x402/pull/4249",
+  "kept": false,
+  "removed_because": "log",
+  "proof": "test fails before the fix, 100% of the touched code is older than the snapshot"
+ },
+ {
+  "commit": "b1427d5",
+  "title": "fix(evm): report recipient mismatch with the spec reason code",
+  "link": "https://github.com/x402-foundation/x402/pull/4174",
+  "kept": false,
+  "removed_because": "reason code",
+  "proof": "test fails before the fix, 100% of the touched code is older than the snapshot"
+ },
+ {
+  "commit": "12622be",
+  "title": "fix(go): reject non-canonical exact EVM amounts",
+  "link": "https://github.com/x402-foundation/x402/pull/4304",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "765ceb3",
+  "title": "fix(siwx): checksum SIWE account address so cross-SDK sign-in verifies",
+  "link": "https://github.com/x402-foundation/x402/pull/4272",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "1fd4295",
+  "title": "fix(evm): reject signatures batch settlement cannot recover",
+  "link": "https://github.com/x402-foundation/x402/pull/4319",
+  "kept": true,
+  "proof": "test fails before the fix, 95% of the touched code is older than the snapshot"
+ },
+ {
+  "commit": "aa0168c",
+  "title": "fix(go): resolve client scheme lookups through wildcard registrations",
+  "link": "https://github.com/x402-foundation/x402/pull/4410",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "95af367",
+  "title": "fix(go/http): return 412 for permit2_allowance_required",
+  "link": "https://github.com/x402-foundation/x402/pull/4418",
+  "kept": false,
+  "removed_because": "HTTP status",
+  "proof": "test fails before the fix, 100% of the touched code is older than the snapshot"
+ },
+ {
+  "commit": "c09098f",
+  "title": "fix(go): resolve server scheme lookups through wildcard registrations",
+  "link": "https://github.com/x402-foundation/x402/pull/3862",
+  "kept": true,
+  "proof": "test fails before the fix, 100% of the touched code is older than the snapshot"
+ },
+ {
+  "commit": "3760477",
+  "title": "fix(go/http): drop handler headers when settlement fails",
+  "link": "https://github.com/x402-foundation/x402/pull/4463",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "3ffdb7b",
+  "title": "fix(go): accept EIP-2612 deadlines that overflow int64",
+  "link": "https://github.com/x402-foundation/x402/pull/4513",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "f020849",
+  "title": "fix(svm): isolate the fee payer from every exact protocol instruction",
+  "link": "https://github.com/x402-foundation/x402/pull/4550",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "8920c40",
+  "title": "fix(go/svm): let spend controls recognize upto default assets",
+  "link": "https://github.com/x402-foundation/x402/pull/4591",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "e59a911",
+  "title": "fix(ts/go): check delegated caller binding on batch-settlement and svm upto",
+  "link": "https://github.com/x402-foundation/x402/pull/4636",
+  "kept": false,
+  "removed_because": "new check",
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "55ee800",
+  "title": "fix(go): align exact EVM settle reasons, SVM batch discovery and client hook contexts with TypeScript",
+  "link": "https://github.com/x402-foundation/x402/pull/4758",
+  "kept": false,
+  "removed_because": "reason codes and hook data",
+  "proof": "test fails before the fix, 100% of the touched code is older than the snapshot"
+ },
+ {
+  "commit": "cb2334d",
+  "title": "fix(go): enforce additive-extra policy after scheme 402 enrichment",
+  "link": "https://github.com/x402-foundation/x402/pull/4752",
+  "kept": true,
+  "proof": "test fails before the fix, 89% of the touched code is older than the snapshot"
+ },
+ {
+  "commit": "70422c8",
+  "title": "fix(go): surface OnAfterPaymentCreation hook errors",
+  "link": "https://github.com/x402-foundation/x402/pull/3651",
+  "kept": true,
+  "proof": "test fails before the fix, 100% of the touched code is older than the snapshot"
+ },
+ {
+  "commit": "4490752",
+  "title": "fix(go/http): keep & and quotes intact in paywall config strings",
+  "link": "https://github.com/x402-foundation/x402/pull/4607",
+  "kept": false,
+  "removed_because": "page text",
+  "proof": "test fails before the fix, 100% of the touched code is older than the snapshot"
+ },
+ {
+  "commit": "df7cfe1",
+  "title": "fix(go/http): render the requirement PaywallBuilder picked a handler for",
+  "link": "https://github.com/x402-foundation/x402/pull/4521",
+  "kept": true,
+  "proof": "test fails before the fix, 100% of the touched code is older than the snapshot"
+ },
+ {
+  "commit": "9ed09d1",
+  "title": "fix(svm): report a confirmed on-chain failure as terminal, not pending",
+  "link": "https://github.com/x402-foundation/x402/pull/3784",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "457056c",
+  "title": "fix(svm): report a payment-channel failure only once it is confirmed",
+  "link": "https://github.com/x402-foundation/x402/pull/4886",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "7402608",
+  "title": "fix(go/http): retry facilitator initialization after a failed startup",
+  "link": "https://github.com/x402-foundation/x402/pull/4612",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ }
+]

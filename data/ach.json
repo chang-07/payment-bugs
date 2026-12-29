@@ -1,0 +1,349 @@
+[
+ {
+  "commit": "4cb6284",
+  "title": "fix: keep EffectiveEntryDate and ForeignExchangeReference when segmenting IAT files",
+  "link": "https://github.com/moov-io/ach/pull/1930",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "14db650",
+  "title": "Return each ACH entry with all of its addenda",
+  "link": "https://github.com/moov-io/ach/pull/1929",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "fcb3256",
+  "title": "Report the correct batch count for mixed ACH files",
+  "link": "https://github.com/moov-io/ach/pull/1936",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "e2f88f6",
+  "title": "fix: validate IAT headers during file validation",
+  "link": "https://github.com/moov-io/ach/pull/1926",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "9f83914",
+  "title": "fix: preserve FileHeader ReferenceCode and FormatCode in SegmentFile",
+  "link": "https://github.com/moov-io/ach/pull/1938",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "1871d79",
+  "title": "fix: keep TraceNumbers when segmenting IAT batches",
+  "link": "https://github.com/moov-io/ach/pull/1976",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "5a80a1b",
+  "title": "fix: preserve input batch headers when flattening",
+  "link": "https://github.com/moov-io/ach/pull/1973",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "70d1aec",
+  "title": "fix: preserve validation options when splitting merged ACH files",
+  "link": "https://github.com/moov-io/ach/pull/1974",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "98fb791",
+  "title": "fix: keep the Message Authentication Code when building a batch",
+  "link": "https://github.com/moov-io/ach/pull/1979",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "90796eb",
+  "title": "fix: reject routing numbers that aren't all digits",
+  "link": "https://github.com/moov-io/ach/pull/1980",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "c64af78",
+  "title": "fix: read records in Iterator the way Reader.Read does",
+  "link": "https://github.com/moov-io/ach/pull/1981",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "1ded0d3",
+  "title": "fix: set EntryDetail Category during JSON decode",
+  "link": "https://github.com/moov-io/ach/pull/1983",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "8587a3b",
+  "title": "fix: preserve Addenda05 PaymentRelatedInformation spaces when PreserveSpaces is set",
+  "link": "https://github.com/moov-io/ach/pull/1985",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "ea40ac4",
+  "title": "fix: keep batch numbers when flattening with PreserveBatchNumbers",
+  "link": "https://github.com/moov-io/ach/pull/2018",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "9465072",
+  "title": "fix(server): keep ValidateOpts when cloning a file for reversal",
+  "link": "https://github.com/moov-io/ach/pull/2019",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "dd16e09",
+  "title": "fix: check ADVControl.LineNumber in Reader.Read and parseLine",
+  "link": "https://github.com/moov-io/ach/pull/2022",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "4700b1d",
+  "title": "fix: keep IAT batches with different dates or exchange rates apart when merging",
+  "link": "https://github.com/moov-io/ach/pull/2023",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "82c06da",
+  "title": "server: add matching json keys to error responses",
+  "link": "https://github.com/moov-io/ach/pull/2027",
+  "kept": false,
+  "removed_because": "response keys",
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "09311d9",
+  "title": "server: return 400 for a bad validation query parameter and a batch request with no batch",
+  "link": "https://github.com/moov-io/ach/pull/2033",
+  "kept": false,
+  "removed_because": "HTTP status",
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "8a065a5",
+  "title": "server: add validateTotals to the validate endpoint",
+  "link": "https://github.com/moov-io/ach/pull/2040",
+  "kept": false,
+  "removed_because": "new option",
+  "proof": "test fails before the fix, 100% of the touched code is older than the snapshot"
+ },
+ {
+  "commit": "ec4e8f6",
+  "title": "fix: check IAT entries against the batch's service class code",
+  "link": "https://github.com/moov-io/ach/pull/2034",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "7aa8863",
+  "title": "fix: do not change the source file in SegmentFile",
+  "link": "https://github.com/moov-io/ach/pull/2035",
+  "kept": true,
+  "proof": "test fails before the fix, 100% of the touched code is older than the snapshot"
+ },
+ {
+  "commit": "edda918",
+  "title": "fix: keep batches with different header fields apart when merging",
+  "link": "https://github.com/moov-io/ach/pull/2044",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "b54a35d",
+  "title": "fix: read C07 corrected data with a 17 character account number",
+  "link": "https://github.com/moov-io/ach/pull/2043",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "da17a71",
+  "title": "fix: keep IAT batches apart when merge headers differ",
+  "link": "https://github.com/moov-io/ach/pull/2049",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "6f7c9fa",
+  "title": "fix: read the TRC and XCK Item Research Number from position 61",
+  "link": "https://github.com/moov-io/ach/pull/2048",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "2dba75a",
+  "title": "fix: read IAT return Addenda Information from position 46",
+  "link": "https://github.com/moov-io/ach/pull/2050",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "0c7e779",
+  "title": "fix: read empty directories through MergeDirOptions.FS",
+  "link": "https://github.com/moov-io/ach/pull/2051",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "49c487c",
+  "title": "fix: write the C06 and C07 transaction code in its Nacha positions",
+  "link": "https://github.com/moov-io/ach/pull/2053",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "5374c73",
+  "title": "fix: write IAT Notification of Change addenda as 94 characters",
+  "link": "https://github.com/moov-io/ach/pull/2055",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "ff6102f",
+  "title": "fix(server): apply ACH_MAX_BODY_SIZE to remaining POST decoders",
+  "link": "https://github.com/moov-io/ach/pull/2066",
+  "kept": false,
+  "removed_because": "size limit",
+  "proof": "test fails before the fix, 100% of the touched code is older than the snapshot"
+ },
+ {
+  "commit": "9b80a85",
+  "title": "fix: honor ValidateOpts passed to FileHeader.ValidateWith",
+  "link": "https://github.com/moov-io/ach/pull/2081",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "e40d439",
+  "title": "fix: honor ValidateOpts passed to File.ValidateWith",
+  "link": "https://github.com/moov-io/ach/pull/2083",
+  "kept": true,
+  "proof": "test fails before the fix, 100% of the touched code is older than the snapshot"
+ },
+ {
+  "commit": "ca74d92",
+  "title": "fix(reader): propagate ValidateOpts to ADV and IAT controls and Addenda99",
+  "link": "https://github.com/moov-io/ach/pull/2084",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "50bc078",
+  "title": "fix: let CIE batches validate after a reversal",
+  "link": "https://github.com/moov-io/ach/pull/2085",
+  "kept": true,
+  "proof": "test fails before the fix, 100% of the touched code is older than the snapshot"
+ },
+ {
+  "commit": "eb99310",
+  "title": "fix(adv): return CheckDigit parse error in ADVEntryDetail.Validate",
+  "link": "https://github.com/moov-io/ach/pull/2088",
+  "kept": true,
+  "proof": "test fails before the fix, 100% of the touched code is older than the snapshot"
+ },
+ {
+  "commit": "5b9026b",
+  "title": "fix: slice Addenda98 corrected data by characters, not bytes",
+  "link": "https://github.com/moov-io/ach/pull/2099",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "4f206dc",
+  "title": "fix: preserve OFFSET addenda and entry addenda count",
+  "link": "https://github.com/moov-io/ach/pull/2100",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "4851a9c",
+  "title": "fix: preserve all OFFSET addenda and reject unsafe rebuilds",
+  "link": "https://github.com/moov-io/ach/pull/2104",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "881091a",
+  "title": "fix: drop the R from the dishonored return reason code in contested addenda information",
+  "link": "https://github.com/moov-io/ach/pull/2111",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "04ad2f8",
+  "title": "fix: propagate ValidateOpts to ADV entries and ADV batch control",
+  "link": "https://github.com/moov-io/ach/pull/2112",
+  "kept": true,
+  "proof": "test fails before the fix, 100% of the touched code is older than the snapshot"
+ },
+ {
+  "commit": "43149ed",
+  "title": "fix(enr): slice business IndividualName by runes instead of bytes",
+  "link": "https://github.com/moov-io/ach/pull/2110",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "62ea664",
+  "title": "fix: honor CheckTransactionCode on ADV entries",
+  "link": "https://github.com/moov-io/ach/pull/2108",
+  "kept": true,
+  "proof": "test fails before the fix, 100% of the touched code is older than the snapshot"
+ },
+ {
+  "commit": "2956161",
+  "title": "fix: count runes when trimming and padding ACH lines",
+  "link": "https://github.com/moov-io/ach/pull/2107",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "405acf2",
+  "title": "fix: keep IAT batches without a batch control when reading a file",
+  "link": "https://github.com/moov-io/ach/pull/2115",
+  "kept": true,
+  "proof": "test fails before the fix, 100% of the touched code is older than the snapshot"
+ },
+ {
+  "commit": "1f99087",
+  "title": "fix: reject wrong-kind batch entries and index merge batches by header",
+  "link": "https://github.com/moov-io/ach/pull/2116",
+  "kept": true,
+  "proof": "test fails before the fix, 100% of the touched code is older than the snapshot"
+ },
+ {
+  "commit": "41c56a4",
+  "title": "fix: keep the OFAC screening indicators when reading IAT entries",
+  "link": "https://github.com/moov-io/ach/pull/2117",
+  "kept": true,
+  "proof": "test fails before the fix, 100% of the touched code is older than the snapshot"
+ },
+ {
+  "commit": "693cebe",
+  "title": "fix: allow returns of DNE entries",
+  "link": "https://github.com/moov-io/ach/pull/2118",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ },
+ {
+  "commit": "a246248",
+  "title": "fix: guard nil Addenda02 in BatchMTE.InvalidEntries",
+  "link": "https://github.com/moov-io/ach/pull/2119",
+  "kept": true,
+  "proof": "test fails on the snapshot"
+ }
+]
